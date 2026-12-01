@@ -10,23 +10,39 @@
 
 ---
 
-<p align="center">
-  <a href="https://cv.loto-tracker.fr/">
-    <img src="https://img.shields.io/badge/My_CV_%26_Portfolio-2563EB?style=for-the-badge&logo=readme&logoColor=white"/>
-  </a>
-</p>
 
 <p align="center">
   <a href="https://cv.loto-tracker.fr/">
-    <img src="https://skillicons.dev/icons?i=html,css,js"/>
-  </a>
-  <a href="https://cv.loto-tracker.fr/react/">
-    <img src="https://skillicons.dev/icons?i=react"/>
-  </a>
-  <a href="https://cv.loto-tracker.fr/angular/">
-    <img src="https://skillicons.dev/icons?i=angular"/>
+    <img src="https://img.shields.io/badge/MON_CV_%26_PORTFOLIO-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="CV et portfolio"/>
   </a>
 </p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <a href="https://cv.loto-tracker.fr/">
+        <img src="https://skillicons.dev/icons?i=html,css,js" height="43" alt="HTML CSS JS"/>
+        <br/><strong>HTML</strong>
+        <br/>Ouvrir en HTML
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://cv.loto-tracker.fr/react/">
+        <img src="https://skillicons.dev/icons?i=react" height="43" alt="React"/>
+        <br/><strong>React</strong>
+        <br/>Ouvrir en React
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://cv.loto-tracker.fr/angular/">
+        <img src="https://skillicons.dev/icons?i=angular" height="43" alt="Angular"/>
+        <br/><strong>Angular</strong>
+        <br/>Ouvrir en Angular
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ## About
 
@@ -360,14 +376,25 @@ src="https://github-readme-streak-stats.herokuapp.com/?user=SDINAHET&theme=tokyo
 
 ---
 
-# Activity
+<!-- # Activity
 
 
 <p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SDINAHET&theme=tokyo-night&hide_border=true"/>
 
+</p> -->
+
+
+## Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SDINAHET&theme=tokyo-night&hide_border=true"
+    alt="GitHub activity graph"
+  />
 </p>
+
 
 
 
