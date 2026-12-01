@@ -122,7 +122,7 @@ Prometheus • Grafana • Uptime Kuma • Cloudflare
 
 <b>Frontend</b><br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,angular" />
 
 </p>
 
@@ -202,6 +202,28 @@ Prometheus • Grafana • Uptime Kuma • Cloudflare
 ---
 
 ## Featured Projects
+
+### Interactive CV & Multi-Technology Portfolio
+
+Personal CV and portfolio implemented with three different frontend technologies to explore and compare their architectures.
+
+- HTML5 / CSS3 / Vanilla JavaScript
+- React
+- Angular
+- Responsive design, light/dark mode and French/English support
+- Docker deployment and HTTPS
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,docker" />
+</p>
+
+**Live versions:** [HTML / JS](https://cv.loto-tracker.fr/) | [React](https://cv.loto-tracker.fr/react/) | [Angular](https://cv.loto-tracker.fr/angular/)
+
+**Repository:** https://github.com/SDINAHET/CV
+
+---
+
+
 
 ### Loto Tracker
 
