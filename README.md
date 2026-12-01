@@ -10,6 +10,24 @@
 
 ---
 
+<p align="center">
+  <a href="https://cv.loto-tracker.fr/">
+    <img src="https://img.shields.io/badge/My_CV_%26_Portfolio-2563EB?style=for-the-badge&logo=readme&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cv.loto-tracker.fr/">
+    <img src="https://skillicons.dev/icons?i=html,css,js"/>
+  </a>
+  <a href="https://cv.loto-tracker.fr/react/">
+    <img src="https://skillicons.dev/icons?i=react"/>
+  </a>
+  <a href="https://cv.loto-tracker.fr/angular/">
+    <img src="https://skillicons.dev/icons?i=angular"/>
+  </a>
+</p>
+
 ## About
 
 I build secure, scalable and maintainable web applications.
