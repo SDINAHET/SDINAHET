@@ -45,13 +45,27 @@
 
 <p align="center">
   <a href="https://cv.loto-tracker.fr/">
-    <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&amp;format=svg&amp;margin=12&amp;data=https%3A%2F%2Fcv.loto-tracker.fr%2F"
-         width="140"
-         height="140"
-         alt="QR code - CV Stéphane Dinahet" />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="./cv-qrcode-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="./cv-qrcode-light.svg"
+      />
+      <img
+        src="./cv-qrcode-light.svg"
+        width="160"
+        height="160"
+        alt="QR code - CV Stéphane Dinahet"
+      />
+    </picture>
   </a>
-  <br/><strong>Mon CV sur mobile</strong>
-  <br/>Scannez le QR code pour accéder à mon portfolio.
+  <br/>
+  <strong>Mon CV sur mobile</strong>
+  <br/>
+  Scannez le QR code pour accéder à mon portfolio.
 </p>
 
 
