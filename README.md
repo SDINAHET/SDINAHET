@@ -43,50 +43,16 @@
   </tr>
 </table>
 
-<h1 align="center">Stéphane Dinahet</h1>
-
-<p align="center">
-  <b>Backend Developer</b> • Java Enthusiast • DevOps • Self-Hosting
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1200&color=6DB33F&center=true&vCenter=true&width=900&lines=Java+21+Developer;Spring+Boot+Enthusiast;Building+Secure+REST+APIs;PostgreSQL+%7C+MongoDB+%7C+Docker;Self-Hosting+Projects;Cybersecurity+Learner"/>
-</p>
-
----
-
-
 <p align="center">
   <a href="https://cv.loto-tracker.fr/">
-    <img src="https://img.shields.io/badge/MON_CV_%26_PORTFOLIO-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="CV et portfolio"/>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&amp;format=svg&amp;margin=12&amp;data=https%3A%2F%2Fcv.loto-tracker.fr%2F"
+         width="140"
+         height="140"
+         alt="QR code - CV Stéphane Dinahet" />
   </a>
+  <br/><strong>Mon CV sur mobile</strong>
+  <br/>Scannez le QR code pour accéder à mon portfolio.
 </p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="180">
-      <a href="https://cv.loto-tracker.fr/">
-        <img src="https://skillicons.dev/icons?i=html,css,js" height="43" alt="HTML CSS JS"/>
-        <br/><strong>HTML</strong>
-        <br/>Ouvrir en HTML
-      </a>
-    </td>
-    <td align="center" width="180">
-      <a href="https://cv.loto-tracker.fr/react/">
-        <img src="https://skillicons.dev/icons?i=react" height="43" alt="React"/>
-        <br/><strong>React</strong>
-        <br/>Ouvrir en React
-      </a>
-    </td>
-    <td align="center" width="180">
-      <a href="https://cv.loto-tracker.fr/angular/">
-        <img src="https://skillicons.dev/icons?i=angular" height="43" alt="Angular"/>
-        <br/><strong>Angular</strong>
-        <br/>Ouvrir en Angular
-      </a>
-    </td>
-  </tr>
-</table>
 
 
 ## About
